@@ -1,2 +1,3 @@
 # generative-ai
-This repo displays my generative AI project
+In 2023, I attended a machine learning course, and this was one of my projects in that course. It consists of a .ipynb file and a .pdf document that summarizes the project, says what dataset was used, and examples of generated images. The dataset consisted of various cats. The .ipynb file is ideally run in Google Colab. You need to supply a zip file that consists of the training images or various subdirectories of training images. The path to this zip file is given by the variable `archive_path`. The .ipynb file assumes that there will be a CAT_00 subdirectory (as indicated by `data_path = f"{input_path}/CAT_00"`) in the extracted archive, but this can be changed.
+Ultimately, As long as `data_path` refers to a valid path of images (such as cat images), then the rest of the code should work.
